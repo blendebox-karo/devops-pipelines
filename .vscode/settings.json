@@ -1,0 +1,5 @@
+{
+    "yaml.schemas": {
+        "https://www.schemastore.org/github-workflow.json": "file:///c%3A/Users/USER/Desktop/DEVOPS/STAGE%202%20CI-CD%20PIPELINES/devops-pipelines/.github/workflows/pipeline.yaml"
+    }
+}
